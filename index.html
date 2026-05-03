@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rafa Unhas – Decoradas e Acessórios</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Cormorant+Garamond:wght@300;400;600&family=Great+Vibes&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ══ TELA DE CARREGAMENTO ══ -->
+  <div id="loader">
+    <div class="logo-load">Rafa Unhas</div>
+    <div class="tagline-load">Decoradas &amp; Acessórios</div>
+    <div class="progress-bar">
+      <div class="progress-fill"></div>
+    </div>
+  </div>
+
+  <!-- ══ CABEÇALHO ══ -->
+  <header>
+    <a class="brand" href="#">Rafa Unhas</a>
+
+    <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+
+    <nav id="main-nav">
+      <a href="#produtos">Produtos</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#avaliacoes">Avaliações</a>
+      <a href="#contato">Contato</a>
+    </nav>
+
+    <button class="cart-btn" onclick="openCart()">
+      <span>🛒</span>
+      <span>Carrinho</span>
+      <span class="cart-count" id="cart-count">0</span>
+    </button>
+  </header>
+
+  <!-- ══ HERO ══ -->
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-blob blob-1"></div>
+    <div class="hero-blob blob-2"></div>
+
+    <div class="hero-content">
+      <p class="hero-eyebrow">✦ Cassilândia – MS ✦</p>
+      <h1 class="hero-title">Rafa Unhas</h1>
+      <p class="hero-sub">Decoradas &amp; Acessórios</p>
+
+      <div class="hero-cta">
+        <a href="#produtos" class="btn-primary">Ver Produtos</a>
+        <a href="#contato" class="btn-secondary">Fale Conosco</a>
+      </div>
+
+      <div class="hero-badges">
+        <div class="badge"><span>⭐</span> Nota 5,0 no Google</div>
+        <div class="badge"><span>☕</span> Cafezinho pra você</div>
+        <div class="badge"><span>💅</span> Atendimento impecável</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ PRODUTOS ══ -->
+  <section class="products" id="produtos">
+    <div class="section-header">
+      <h2>Nossos Produtos</h2>
+      <p>Beleza que transforma</p>
+      <div class="section-line"></div>
+    </div>
+
+    <div class="filter-bar">
+      <button class="filter-btn active" onclick="filterProducts(this,'all')">Todos</button>
+      <button class="filter-btn" onclick="filterProducts(this,'unhas')">Unhas</button>
+      <button class="filter-btn" onclick="filterProducts(this,'acessorios')">Acessórios</button>
+      <button class="filter-btn" onclick="filterProducts(this,'cosmeticos')">Cosméticos</button>
+    </div>
+
+    <!-- Os cards de produto são gerados pelo JavaScript -->
+    <div class="products-grid" id="products-grid"></div>
+  </section>
+
+  <!-- ══ FAIXA INFORMATIVA ══ -->
+  <div class="info-strip">
+    <div class="info-item">
+      <div class="icon">🚚</div>
+      <h3>Entrega</h3>
+      <p>Consulte disponibilidade para entrega na sua região.</p>
+    </div>
+    <div class="info-item">
+      <div class="icon">💳</div>
+      <h3>Formas de Pagamento</h3>
+      <p>Pix, cartão de crédito e débito aceitos.</p>
+    </div>
+    <div class="info-item">
+      <div class="icon">📞</div>
+      <h3>Atendimento</h3>
+      <p>Seg–Sáb das 8h às 20h via WhatsApp.</p>
+    </div>
+    <div class="info-item">
+      <div class="icon">🎁</div>
+      <h3>Produtos Selecionados</h3>
+      <p>Loja recheada de novidades toda semana.</p>
+    </div>
+  </div>
+
+  <!-- ══ AVALIAÇÕES ══ -->
+  <section class="reviews" id="avaliacoes">
+    <div class="section-header">
+      <h2>O que dizem sobre nós</h2>
+      <p>Avaliações Google</p>
+      <div class="section-line"></div>
+    </div>
+
+    <div class="rating-summary">
+      <div class="rating-number">5,0</div>
+      <div>
+        <div class="stars">★★★★★</div>
+        <div class="rating-label">3 avaliações no Google</div>
+      </div>
+    </div>
+
+    <div class="reviews-grid">
+      <div class="review-card" style="animation-delay:.1s">
+        <blockquote>Loja recheada de novidades, excelente atendimento e um delicioso cafezinho.</blockquote>
+        <div class="review-author">
+          <div class="avatar">F</div>
+          <div class="review-author-info">
+            <div class="name">Fernanda Costa Dias</div>
+            <div class="stars">★★★★★</div>
+            <div class="date">Um ano atrás</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="review-card" style="animation-delay:.2s">
+        <blockquote>Atendimento impecável. Super recomendo!</blockquote>
+        <div class="review-author">
+          <div class="avatar">R</div>
+          <div class="review-author-info">
+            <div class="name">Rafaella Oliveira</div>
+            <div class="stars">★★★★★</div>
+            <div class="date">Um ano atrás</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="review-card" style="animation-delay:.3s">
+        <blockquote>Loja completa e com atendimento diferenciado. Voltarei sempre!</blockquote>
+        <div class="review-author">
+          <div class="avatar">R</div>
+          <div class="review-author-info">
+            <div class="name">Raquel Martins</div>
+            <div class="stars">★★★★★</div>
+            <div class="date">Uma semana atrás · Nova</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ SOBRE ══ -->
+  <section id="sobre" class="sobre-section">
+    <div class="section-header">
+      <h2>Sobre a Loja</h2>
+      <p>Nossa história</p>
+      <div class="section-line"></div>
+    </div>
+    <div class="sobre-text">
+      <p>A <strong>Rafa Unhas – Decoradas e Acessórios</strong> é uma loja especializada em beleza feminina localizada em Cassilândia, Mato Grosso do Sul. Com atendimento personalizado, produtos de qualidade e aquele cafezinho especial, criamos uma experiência de compra única para cada cliente.</p>
+      <br>
+      <p>Nota <strong>5,0 ⭐</strong> no Google · Aberta de segunda a sábado até as 20h</p>
+    </div>
+  </section>
+
+  <!-- ══ RODAPÉ / CONTATO ══ -->
+  <footer class="contact-section" id="contato">
+    <div class="contact-grid">
+      <div class="contact-col">
+        <h4>Rafa Unhas</h4>
+        <p>Decoradas e Acessórios</p>
+        <p class="muted">Nota 5,0 ⭐ no Google</p>
+      </div>
+      <div class="contact-col">
+        <p class="label">Endereço</p>
+        <p>R. Olímpio Dias dos Santos, 84</p>
+        <p>Alto Izanópolis</p>
+        <p>Cassilândia – MS, 79540-000</p>
+      </div>
+      <div class="contact-col">
+        <p class="label">Contato</p>
+        <a href="tel:+5567981761186">(67) 98176-1186</a>
+        <a href="tel:+5567999961425">(67) 99996-1425</a>
+        <p class="label" style="margin-top:16px">Horário</p>
+        <p>Seg–Sáb · 8h às 20h</p>
+      </div>
+      <div class="contact-col">
+        <p class="label">Redes &amp; Mapa</p>
+        <a href="https://wa.me/5567981761186" target="_blank">💬 WhatsApp</a>
+        <a href="https://www.google.com/maps/place/Rafa+acess%C3%B3rios/@-19.1249198,-51.7312213,17z" target="_blank">📍 Ver no Google Maps</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      © 2025 <span>Rafa Unhas – Decoradas e Acessórios</span>. Todos os direitos reservados.
+    </div>
+  </footer>
+
+  <!-- ══ BOTÃO FLUTUANTE WHATSAPP ══ -->
+  <a class="wa-float" href="https://wa.me/5567981761186" target="_blank" title="Fale conosco no WhatsApp">💬</a>
+
+  <!-- ══ CARRINHO (gaveta lateral) ══ -->
+  <div class="cart-overlay" id="cart-overlay" onclick="closeCartOnOverlay(event)">
+    <div class="cart-drawer">
+      <div class="cart-header">
+        <h3>Meu Carrinho</h3>
+        <button class="close-btn" onclick="closeCart()">✕</button>
+      </div>
+      <div class="cart-items" id="cart-items">
+        <div class="cart-empty">Seu carrinho está vazio ✨</div>
+      </div>
+      <div class="cart-footer">
+        <div class="cart-total">
+          <span>Total</span>
+          <span id="cart-total">R$ 0,00</span>
+        </div>
+        <button class="checkout-btn" onclick="checkout()">Finalizar via WhatsApp 💬</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══ NOTIFICAÇÃO (toast) ══ -->
+  <div class="toast" id="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
